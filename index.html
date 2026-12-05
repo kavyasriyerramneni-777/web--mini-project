@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ember &amp; Thyme — Wood-fired Kitchen</title>
+  <meta name="description" content="Seasonal wood-fired dishes, natural wines and a warm table downtown. See the menu and book a table.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#top" class="brand">Ember <span>&amp;</span> Thyme</a>
+      <ul class="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+      <a href="#reserve" class="btn btn-solid btn-sm">Book a table</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Wood-fired &middot; Seasonal &middot; Since 2014</p>
+          <h1>Cooked over <em>open flame</em>, served with care.</h1>
+          <p class="lede">A neighbourhood kitchen built around one oak-burning hearth, local farms and a short list of natural wines.</p>
+          <div class="hero-actions">
+            <a href="#reserve" class="btn btn-solid">Reserve now</a>
+            <a href="#menu" class="btn btn-ghost">View menu</a>
+          </div>
+        </div>
+
+        <aside class="hero-side">
+          <blockquote>
+            <p>&ldquo;The best roast chicken in the city &mdash; smoky, bright, unforgettable.&rdquo;</p>
+            <cite>&mdash; City Food Guide</cite>
+          </blockquote>
+          <dl class="hours">
+            <div>
+              <dt>Tue &ndash; Sun</dt>
+              <dd>5 &ndash; 11pm</dd>
+            </div>
+            <div>
+              <dt>Weekend brunch</dt>
+              <dd>10am &ndash; 2pm</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== MENU ===== -->
+    <section class="menu" id="menu">
+      <div class="container">
+        <h2>The Menu</h2>
+        <p class="section-note">Changes with the seasons. Ask us about today&rsquo;s specials.</p>
+
+        <div class="menu-grid">
+          <div class="menu-col">
+            <h3>Starters</h3>
+            <ul class="dishes">
+              <li>
+                <div class="dish-name">
+                  <p class="name">Charred Sourdough</p>
+                  <p class="desc">Cultured butter, smoked sea salt</p>
+                </div>
+                <span class="price">$9</span>
+              </li>
+              <li>
+                <div class="dish-name">
+                  <p class="name">Burrata &amp; Peaches</p>
+                  <p class="desc">Basil oil, toasted hazelnut</p>
+                </div>
+                <span class="price">$16</span>
+              </li>
+              <li>
+                <div class="dish-name">
+                  <p class="name">Ember Carrots</p>
+                  <p class="desc">Whipped feta, hot honey, dukkah</p>
+                </div>
+                <span class="price">$13</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-col">
+            <h3>From the Fire</h3>
+            <ul class="dishes">
+              <li>
+                <div class="dish-name">
+                  <p class="name">Half Chicken</p>
+                  <p class="desc">Lemon, thyme, salsa verde</p>
+                </div>
+                <span class="price">$28</span>
+              </li>
+              <li>
+                <div class="dish-name">
+                  <p class="name">Ribeye 12oz</p>
+                  <p class="desc">Bone marrow butter, charred onion</p>
+                </div>
+                <span class="price">$46</span>
+              </li>
+              <li>
+                <div class="dish-name">
+                  <p class="name">Whole Branzino</p>
+                  <p class="desc">Fennel, capers, brown butter</p>
+                </div>
+                <span class="price">$34</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-col">
+            <h3>Sweets</h3>
+            <ul class="dishes">
+              <li>
+                <div class="dish-name">
+                  <p class="name">Basque Cheesecake</p>
+                  <p class="desc">Burnt top, sour cherries</p>
+                </div>
+                <span class="price">$11</span>
+              </li>
+              <li>
+                <div class="dish-name">
+                  <p class="name">Fire-roasted Figs</p>
+                  <p class="desc">Mascarpone, aged balsamic</p>
+                </div>
+                <span class="price">$10</span>
+              </li>
+              <li>
+                <div class="dish-name">
+                  <p class="name">Dark Chocolate Pot</p>
+                  <p class="desc">Sea salt, olive oil</p>
+                </div>
+                <span class="price">$10</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== OUR STORY ===== -->
+    <section class="story" id="about">
+      <div class="container story-grid">
+        <h2>A kitchen with one rule: <em>respect the fire.</em></h2>
+        <div class="story-copy">
+          <p>Ember &amp; Thyme started with a single hearth and a promise to cook only what the farms near us grow. Ten years later, nothing has changed.</p>
+          <p>Every dish passes through the flame &mdash; slowly, honestly &mdash; and arrives at your table the way we&rsquo;d serve it to family.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESERVATIONS ===== -->
+    <section class="reserve" id="reserve">
+      <div class="container narrow">
+        <h2>Book a table</h2>
+        <p class="section-note">Reservations open 30 days ahead. For groups over 8, please call us.</p>
+
+        <form class="booking" action="#" method="post">
+          <label class="field">
+            <span>Name</span>
+            <input type="text" name="name" required>
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" required>
+          </label>
+          <label class="field">
+            <span>Date</span>
+            <input type="date" name="date" required>
+          </label>
+          <label class="field">
+            <span>Guests</span>
+            <select name="guests">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>6</option>
+              <option>7</option>
+              <option>8</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-solid btn-wide">Request reservation</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" id="visit">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Ember &amp; Thyme</p>
+        <p class="footer-sub">Wood-fired kitchen &amp; wine bar</p>
+      </div>
+      <div class="footer-block">
+        <p class="footer-title">Find us</p>
+        <p>214 Hearth Street<br>Downtown</p>
+      </div>
+      <div class="footer-block">
+        <p class="footer-title">Contact</p>
+        <p>(555) 014-2214<br>hello@emberandthyme.com</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Ember &amp; Thyme. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
